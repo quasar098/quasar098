@@ -7,13 +7,13 @@
 - [autospeedrun](https://github.com/autospeedrun/autospeedrun) - autonomously speedrunning minecraft java 1.16.1 algorithmically (WIP)
 - [midi-playground](https://github.com/quasar098/midi-playground) - the square bounces to the music, and uses a fancy algorithm
 - [dependency-map](https://github.com/jailctf/dependency-map) - automatically generated module dependency map for python/cpython stdlib modules for cpython 3.9.0+
-- [limbos32](https://github.com/quasar098/limbos32) - limbo keys in windows
 - [pwcrack-builder](https://github.com/quasar098/pwcrack-builder) - python library+scripts for piping output to hashcat/jtr
 - [minesweeper screensaver](https://github.com/quasar098/self-solving-minesweeper) - 96% accurate recreation of windows xp minesweeper (but it's a screensaver)
 - [voxyl enhanced](https://github.com/quasar098/voxyl-enhanced) - mod for minecraft 1.8.9 for the bedwarspractice.net server
 - [blackjack caving 2](https://github.com/quasar098/blackjackcaving2) - QoL improvements to the Blackjack Caving word game
 - [kabufuda solitaire](https://github.com/quasar098/kabufuda-solitaire/) - accurate recreation of the popular Zachtronics game
 ### other things i did
+- [limbos32](https://github.com/quasar098/limbos32) - windows recreation of the "keys" minigame from the geometry dash level "Limbo"
 - [castle cows](https://github.com/quasar098/castle-cows) - unfinished but complex prozd inspired cow card game
 - [ictf-archive](https://github.com/quasar098/ictf-archive) - dump of imaginaryCTF for archival purposes
 - [dvd screensaver](https://github.com/quasar098/dvd-screensaver) - dvd screensaver thing
