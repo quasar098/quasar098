@@ -10,8 +10,8 @@
 - [limbos32](https://github.com/quasar098/limbos32) - limbo keys in windows
 - [pwcrack-builder](https://github.com/quasar098/pwcrack-builder) - python library+scripts for piping output to hashcat/jtr
 - [minesweeper screensaver](https://github.com/quasar098/self-solving-minesweeper) - 96% accurate recreation of windows xp minesweeper (but it's a screensaver)
-- [voxyl enhanced](https://github.com/quasar098/voxyl-enhanced) - mod for minecraft 1.8.9 for bedwarspractice.net server
-- [blackjack caving 2](https://github.com/quasar098/blackjackcaving2) - QOL improvements to the Blackjack Caving word game
+- [voxyl enhanced](https://github.com/quasar098/voxyl-enhanced) - mod for minecraft 1.8.9 for the bedwarspractice.net server
+- [blackjack caving 2](https://github.com/quasar098/blackjackcaving2) - QoL improvements to the Blackjack Caving word game
 - [kabufuda solitaire](https://github.com/quasar098/kabufuda-solitaire/) - accurate recreation of the popular Zachtronics game
 ### other things i did
 - [castle cows](https://github.com/quasar098/castle-cows) - unfinished but complex prozd inspired cow card game
